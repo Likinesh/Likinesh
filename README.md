@@ -2,9 +2,9 @@
 
 <div align="center">
   
-**Full-Stack Developer | Cloud Solutions Architect | Problem Solver**
+**Software Development Engineer @ TBO.com | Full-Stack Developer**
 
-Building scalable web and mobile applications with modern tech stacks. Currently interning at Publicis Sapient, working on cloud-native telemetry solutions and real-time systems.
+Building scalable web and mobile applications with modern tech stacks.
 
 [📧 Email](mailto:likithkk2004@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/likith-krishnasai-kommareddy-b4203025a/) • [🐙 GitHub](https://github.com/Likinesh) • [🎯 LeetCode](https://leetcode.com/Likithkk)
 
@@ -14,8 +14,8 @@ Building scalable web and mobile applications with modern tech stacks. Currently
 
 ## 🚀 About Me
 
-- 🔭 **Currently:** ASDE Intern at **Publicis Sapient** (May 2025 - July 2025), architecting telemetry solutions and real-time flight tracking systems
-- 🎓 **Studying:** B.Tech in Computer Science & Engineering at **MNNIT Allahabad** | CGPA: **8.68/10**
+- 🔭 **Currently:** SDE at **TBO.com**
+- 🎓 **Education:** B.Tech in Computer Science & Engineering at **MNNIT Allahabad** | CGPA: **8.68/10**
 - 💡 **Passionate about:** Full-stack development, cloud architecture (Azure), microservices, and building scalable user-centric applications
 - 🌱 **Always learning:** Advanced system design, DevOps, and distributed systems
 - 👥 **Mentoring:** 20+ junior developers in web development and collaborative coding practices
@@ -25,6 +25,10 @@ Building scalable web and mobile applications with modern tech stacks. Currently
 ---
 
 ## 💼 Professional Experience
+
+### **SDE** @ TBO.com
+
+---
 
 ### **ASDE Intern** @ Publicis Sapient
 **May 2025 – July 2025** | Bangalore
@@ -208,8 +212,6 @@ Whether you want to collaborate on exciting projects, discuss tech, or just say 
 <div align="center">
 
 ### ⭐ If you find my work interesting, please star my repositories!
-
-**Last updated:** April 2, 2026
 
 ---
 
